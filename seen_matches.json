@@ -242,5 +242,9 @@
     "5000020": {
         "match": "if (rating < 800) { return true; }",
         "date": "2026-11-28 03:32:40"
+    },
+    "5001096": {
+        "match": "Battle at the Mummer's Ford",
+        "date": "2026-12-04 07:15:06"
     }
 }
